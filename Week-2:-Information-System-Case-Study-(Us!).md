@@ -4,16 +4,16 @@ Last week we simulated a task: students were interns and I, your humble instruct
 
 Taking a step back, it is clear that what we actually did was act as a real company - an organization of people - trying to use certain information systems in processes to achieve specific objectives. In particular, we had:
 
-1. Teams (you)
-2. Direction (me)
+1. Organized Employees (you)
+2. Management and Leadership (me)
 3. Objectives (assess information systems)
 4. Tasks (gather and organize information on information systems)
 5. IS Hardware (computer network, networked media display, computers, mobile devices)
 6. IS Software (Google Sheets, Github, online literature)
 7. Data (the information input, organized and stored)
 8. Processes (Github - application for linking information and tasks; Google sheets - application for entering and evaluating tasks)
-9. Time
-10. Cost
+9. Security (is the data, processes, hardware and software secure?)
+10. Cost (usually financial, but also includes time and other factors, e.g. happiness, employee motivation, etc.)
 
 Since you now know our company's "information systems", let's assess them. Is there anything wrong with Google Sheets or Github, or are we even asking the right question?
 
