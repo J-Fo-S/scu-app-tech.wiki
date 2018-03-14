@@ -11,8 +11,8 @@ This is why our reading has been split between "user" texts, such as the HBS rea
 1. How business processes are assessed from the IS design perspective 
 2. What typical personnel are involved in the implementation and use of an information system.
 
-Organize your findings EITHER in a spreadsheet OR by using Google Forms.
+<b>DO: Organize your findings EITHER in a spreadsheet OR by using Google Forms. Ask if you need help.</b>
 
-<b>Assignment for Next Class</b>: Review the literature, terms and concepts we've read and discussed so far. In addition, read these short articles ([i](https://neoteric.eu/10-reasons-why-your-new-it-system-implementation-failed), [2](https://www.forbes.com/sites/bernardmarr/2016/09/13/are-these-the-real-reasons-why-tech-projects-fail/#e1468dd73206)) that give general reasons for IS project failures. Next class, in groups you will write a policy for one of two purposes (your choice):
+<b>Assignment for Next Class</b>: Review the literature, terms and concepts we've read and discussed so far. In addition, read these short articles ([1](https://neoteric.eu/10-reasons-why-your-new-it-system-implementation-failed), [2](https://www.forbes.com/sites/bernardmarr/2016/09/13/are-these-the-real-reasons-why-tech-projects-fail/#e1468dd73206)) that give general reasons for IS project failures. Next class, in groups you will write a policy for one of two purposes (your choice):
 1. To assess the function of a existing IS
 2. To implement a new IS system 
