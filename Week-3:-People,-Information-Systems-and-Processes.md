@@ -13,7 +13,7 @@ This is why our reading has been split between "user" texts, such as the HBS rea
 
 <b>DO: Organize your findings EITHER in a spreadsheet OR by using Google Forms. Ask if you need help.</b>
 
-<b> Upload your work [here](https://drive.google.com/drive/folders/1sF075YnFyOQYbBYPeUGCaulglFP95Rvr?usp=sharing). Title your spreadsheet by your 4 student ids (yes, I know it will be long). Ex: [STUDENTID1]_[STUDENTID2]_[STUDENTID3]_[STUDENTID4]</b>
+<b> Upload your work [here](https://drive.google.com/drive/folders/1sF075YnFyOQYbBYPeUGCaulglFP95Rvr?usp=sharing). Title your spreadsheet by your 4 student ids (yes, I know it will be long). Ex: [STUDENTID1]-[STUDENTID2]-[STUDENTID3]-[STUDENTID4]</b>
 
 <b>Assignment for Next Class</b>: Review the literature, terms and concepts we've read and discussed so far. In addition, read these short articles ([1](https://neoteric.eu/10-reasons-why-your-new-it-system-implementation-failed), [2](https://www.forbes.com/sites/bernardmarr/2016/09/13/are-these-the-real-reasons-why-tech-projects-fail/#e1468dd73206)) that give general reasons for IS project failures. Next class, in groups you will write a policy for one of two purposes (your choice):
 1. To assess the function of a existing IS
