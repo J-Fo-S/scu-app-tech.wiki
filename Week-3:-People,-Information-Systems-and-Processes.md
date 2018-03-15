@@ -6,7 +6,7 @@ In particular, we will look into the interconnected roles of <b>human organizati
 
 This is why our reading has been split between "user" texts, such as the HBS readings, and "designer" texts, such as the Saylor textbook. 
 
-<b>In-Class Assignment</b>: use your newfound reading skills and read Chapter 2 of the Saylor text on Redesigning a Business Process. Then read [this article](https://bus206.pressbooks.com/chapter/chapter-people/) from the section titled <b> Information-Systems Operations and Administration</b> to the end. In your groups, identify 
+<b>In-Class Assignment</b>: use your newfound reading skills and read [Chapter 2 of the Saylor text on Redesigning a Business Process](https://github.com/J-Fo-S/scu-app-tech/blob/master/week-1/Business%20Information%20Systems.pdf). Then read [this article](https://bus206.pressbooks.com/chapter/chapter-people/) from the section titled <b> Information-Systems Operations and Administration</b> to the end. In your groups, identify 
 
 1. How business processes are assessed from the IS design perspective 
 2. What typical personnel are involved in the implementation and use of an information system.
