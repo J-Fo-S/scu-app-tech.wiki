@@ -1,3 +1,5 @@
+### Complete the short answer on last week's reading in [this form](https://goo.gl/forms/Qcw4q3HZcZeWuy223)
+
 ### Individual Assignment - Due by Week 7 Class
 
 As we have learned, IS have the potential to involve not just hardware and software, but people and processes, and not just a company, but other companies and all of the combined companies' resources and clients. Thus, it is not just that the potential for success or failure can be very large, but also that the reasons for so can be very many - even uncountable and unpredictable. So, how can we possibly manage something so large and complex we can't fully understand it?
