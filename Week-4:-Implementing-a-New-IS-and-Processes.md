@@ -1,6 +1,6 @@
 ### Individual Assignment - Due by Week 7 Class
 
-As we have learned, IS have the potential to involve not just hardware and software, but people and processes, and not just a company, but other involved companies and all of the combined companies clients. Thus, it is not just that the potential for success or failure can be very large, but also that the reasons for so can be very many - even uncountable and unpredictable. So, how can we possibly manage something so large and complex we can't fully understand it?
+As we have learned, IS have the potential to involve not just hardware and software, but people and processes, and not just a company, but other companies and all of the combined companies' resources and clients. Thus, it is not just that the potential for success or failure can be very large, but also that the reasons for so can be very many - even uncountable and unpredictable. So, how can we possibly manage something so large and complex we can't fully understand it?
 
 Hint, not by ourselves - it can take a company or more. For our first assignment, we will take our general concepts of what Information Systems (IS) and business processes are and draft a policy document for a hypothetical company on implementing a new IS and business processes.
 
