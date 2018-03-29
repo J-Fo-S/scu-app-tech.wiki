@@ -36,4 +36,4 @@ For instance, section 1.2.2 of the [MIT text](https://github.com/J-Fo-S/scu-app-
 
 Seems more comprehensive, but where exactly do newer technologies and there processes - such as AI, blockchain, cloud computing, etc. fit in? Do they fit into the categories, or must we create new ones? We will look into these questions in greater detail later.
 
-For now, please review the MIT text (section 1.2.2) and the classic model (see links above). Briefly answer this form [LINK TO BE ADDED] when you have finished the reading.
+For now, please review the MIT text (section 1.2.2) and the classic model (see links above). Briefly [answer this form](https://goo.gl/forms/g4fjwIT6NwvqlQZm2) with a 2-4 sentence explanation when you have finished the reading.
