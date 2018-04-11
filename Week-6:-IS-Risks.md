@@ -9,7 +9,7 @@ But before we consider types of risks, be it fraud, a data breach, etc., let's a
 
 Similar to the simple pyramid schemes for organizational structure, these categories help give us orientation, but do not sure the true complexity and inter-dynamics of risk. For example, we can consider risk that is **internal to the organization** as risk arising from individuals within the organization. Or perhaps the financial health of the company. 
 
-Risk **related to information technology** then can be considered as risks arriving from the particular hardware and software of the organization. ***Can the hardware fail? is the software error-proof?*** are some questions for this category. 
+Risk **related to information technology** then can be considered as risks arriving from the particular hardware and software of the organization. <i>Can the hardware fail? is the software error-proof?</i> are some questions for this category. 
 
 Risk **related to information systems and business processes** are risks that arise from an organizations' many different processes and the technologies involved with the processes. For example, is client data safe as it transfers from the sales team to the billing department to the technical teams responsible for installation and maintenance of some hardware and software product? Is sensitive data crucial to security, operations, records and etc. safe from accidental human-error?
 
