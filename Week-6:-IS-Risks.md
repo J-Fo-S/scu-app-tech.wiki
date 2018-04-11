@@ -3,6 +3,28 @@ Risks in IS are as numerous and diverse as information systems themselves, and e
 But before we consider types of risks, be it fraud, a data breach, etc., let's ask where the risks can come from in an information system. Though perhaps not exhaustive, we can focus on 4 main areas:
 
 1. Internal to the Organization
-2. Internal to the Information Technology
-3. Internal to the Information System - Business Processes
+2. Related to Information Technology
+3. Related to Information Systems - Business Processes
 4. External to the Organization. 
+
+Similar to the simple pyramid schemes for organizational structure, these categories help give us orientation, but do not sure the true complexity and inter-dynamics of risk. For example, we can consider risk that is **internal to the organization** as risk arising from individuals within the organization. Or perhaps the financial health of the company. 
+
+Risk **related to information technology** then can be considered as risks arriving from the particular hardware and software of the organization. ***Can the hardware fail? is the software error-proof?*** are some questions for this category. 
+
+Risk **related to information systems and business processes** are risks that arise from an organizations' many different processes and the technologies involved with the processes. For example, is client data safe as it transfers from the sales team to the billing department to the technical teams responsible for installation and maintenance of some hardware and software product? Is sensitive data crucial to security, operations, records and etc. safe from accidental human-error?
+
+Risk **external to the organization** then is risk that arises from outside of the company. Are other companies or individuals seeking to access an organization's technology or data in efforts to harm the organization, its clients, the general public or to benefit illegally from stolen intelligence? What about natural disasters, like earthquakes? And so on..
+
+Once again, simple categorical explanations become complex webs of possibilities. Perhaps it is this reason then that companies focuses on managing risks - such as Deloitte, KPMG and others - now consider most, if not all, risk as related to information systems and business processes.
+
+This approach is sensible. For if information systems and business processes are free of risk (in theory), then the risks internal to the organization, related to technology and external to the organization are greatly reduced or eliminated completely.
+
+Of course, this doesn't necessarily simplify risk, for information systems and business processes are very complex and often unique in each case. It does show us that this way of thinking, in terms of information systems and business processes, has extended to the risk management industry as well.
+
+Read through these two articles from Deloitte and KPMG on identifying and managing key risks within organizations' information systems. Then complete this form [TO BE UPLOADED]
+
+Finally, let's talk about the huge risk management debacle that's likely connected to most if not all of us: Facebook. As you've likely heard, Facebook has come under international scrutiny from governments, clients, academics and activists over its practices. [This article](https://www.sfchronicle.com/opinion/openforum/article/What-all-organizations-need-to-learn-from-12819666.php) makes the case that it results from its CEO and founder's inability to manage and properly respond to risks and responsibilities.
+
+In groups, let's imagine we are on Facebook's Board of Directors. Should Mark Zuckerburg step down?
+
+By the way, in addition to being CEO of the company, Mr. Zuckerburg is also the Chairman of the Board of Directors and controls the majority of its voting power.
