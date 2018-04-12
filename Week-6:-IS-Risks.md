@@ -15,7 +15,7 @@ Risk **related to information technology** then can be considered as risks arriv
 
 Risk **related to information systems and business processes** are risks that arise from an organizations' many different processes and the technologies involved with the processes. For example, is client data safe as it transfers from the sales team to the billing department to the technical teams responsible for installation and maintenance of some hardware and software product? Is sensitive data crucial to security, operations, records and etc. safe from accidental human-error?
 
-Risk **external to the organization** then is risk that arises from outside of the company. Are other companies or individuals seeking to access an organization's technology or data in efforts to harm the organization, its clients, the general public or to benefit illegally from stolen intelligence? What about natural disasters, like earthquakes? And so on..
+Risk **external to the organization** then is risk that arises from outside of the company. Are other companies or individuals seeking to access an organization's technology or data in efforts to harm the organization, its clients, the general public or to benefit illegally from stolen intelligence? Is there political instability, or possible regulatory changes that can negatively affect the business? What about natural disasters, like earthquakes? And so on..
 
 Once again, simple categorical explanations become complex webs of possibilities. Perhaps it is this reason then that companies and professional bodies focusing on managing risks - such as Deloitte, KPMG and others - now consider most, if not all, risk as related to information systems and business processes.
 
