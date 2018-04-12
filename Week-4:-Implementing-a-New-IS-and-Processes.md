@@ -14,4 +14,6 @@ So we need a general policy document that guides the company and its personnel w
 
 I will give class time as well over the next 3 sessions for you to work and ask questions on this assignment. And yes, it is individual - though you may consult each other, you must write your own entirely.
 
-Upload here (LINK WILL BE INSERTED LATER)
+See the assessment rubric [here](https://github.com/J-Fo-S/scu-app-tech/blob/master/resources/assignments_rubric.pdf)
+
+[Upload here](https://goo.gl/forms/7ITjHasVBfZJiBG62)
