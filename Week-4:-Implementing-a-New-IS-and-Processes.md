@@ -10,7 +10,7 @@ To put it in context, any and every company will need implement IS and business 
 
 So we need a general policy document that guides the company and its personnel when new IS and business processes are to be implemented. 
 
-<b>Requirements: Complete [this policy document template](https://github.com/J-Fo-S/scu-app-tech/blob/master/resources/business_process_manual_template.pdf) and submit it by our Week 7 class. Follow the instructions for each section contained in the template. Use 10 terms that you have identified from our readings thus far.</b>
+<b>Requirements: Complete [this policy document template](https://github.com/J-Fo-S/scu-app-tech/blob/master/resources/business_process_manual_template.pdf) and submit it by April 19th at 11:59 p.m. Follow the instructions for each section contained in the template. Use 10 terms that you have identified from our readings thus far.</b>
 
 I will give class time as well over the next 3 sessions for you to work and ask questions on this assignment. And yes, it is individual - though you may consult each other, you must write your own entirely.
 
