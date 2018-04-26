@@ -10,9 +10,9 @@ However, it is the latter - the "human" factors - which make emergent technology
 
 What then are business leaders and managers to do? The perspectives and opinions are plenty. Let's choose a few angles to look at some of the debate surrounding emergent technology. Note that none of these are being prescribed as right or wrong, or even intelligent (in some cases), but these are a sampling of the many narratives surrounding emergent technology.
 
-[Environment](https://www.nytimes.com/2018/01/21/technology/bitcoin-mining-energy-consumption.html)
+[Environment](https://www.bbc.com/education/guides/zwg987h/revision)
 
-[Workplace Culture](http://www.abc.net.au/religion/articles/2015/10/20/4335621.htm)
+[Corporate Culture](http://www.abc.net.au/religion/articles/2015/10/20/4335621.htm)
 
 [Capitalism](http://www.canadianbusiness.com/blogs-and-comment/apple-watch-disruption-ethics/)
 
