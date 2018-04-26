@@ -24,7 +24,7 @@ Read and compare the four articles, answer the [form questions](https://goo.gl/f
 
 Additional reading: [Uber corporate culture case study](https://www.wired.com/story/uber-move-slow-test-things/) 
 
-*** Class Activity
+### Class Activity
 
 If you were a government policy maker charged with regulating "emerging" technologies, what categories or methods would you choose to evaluate their risks and rewards?
 
