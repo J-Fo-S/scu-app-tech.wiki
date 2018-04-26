@@ -2,7 +2,7 @@ So far, we've covered the basic concepts of information systems themselves, how 
 
 Now we turn our attention to modern advents in technology and information systems that are reshaping the IS landscape - either gradually or rapidly. 
 
-Before focusing on a particular technological advancement, let's take stock of the entire <b>field and industry</br> of <b>emergent technology</b>. Like systems design, or management, emergent technology is not just a phenomena, though it is often portrayed as such. It is also a sprawling industry worth billions or trillions itself. Barring some change in how modern capitalism and societies are run, emergent technology will continue to be the largest industry driving investment, development - and failure.
+Before focusing on a particular technological advancement, let's take stock of the entire <b>field and industry</b> of <b>emergent technology</b>. Like systems design, or management, emergent technology is not just a phenomena, though it is often portrayed as such. It is also a sprawling industry worth billions or trillions itself. Barring some change in how modern capitalism and societies are run, emergent technology will continue to be the largest industry driving investment, development - and failure.
 
 The field can be hard to understand for both technological and "human" factors. The former's challenge is generally clear - more and more advanced technologies can be difficult to understand for those who are not involved with them. 
 
