@@ -23,3 +23,9 @@ What then are business leaders and managers to do? The perspectives and opinions
 Read and compare the four articles, answer the [form questions](https://goo.gl/forms/15h1kKfsK4wjkHRA3), and be prepared to discuss in groups the implications and questions these perspectives raise.
 
 Additional reading: [Uber corporate culture case study](https://www.wired.com/story/uber-move-slow-test-things/) 
+
+*** Class Activity
+
+If you were a government policy maker charged with regulating "emerging" technologies, what categories or methods would you choose to evaluate their risks and rewards?
+
+One difficulty of emerging technologies is that we often don't know much about them beforehand. How much knowledge about an emerging technology is sufficient to let it be marketed to public, private or governmental industries?
