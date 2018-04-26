@@ -8,7 +8,7 @@ The field can be hard to understand for both technological and "human" factors. 
 
 However, it is the latter - the "human" factors - which make emergent technology almost endlessly complex. The reason is that almost the entire science and sociology of human beings are involved with emergent technology. And each field - and perhaps each person - has its own interests and concerns with new technology. And these concerns may be financial, technical, ethical, philosophical, environmental and so on.
 
-What then are business leaders and managers to do (besides make money)? The perspectives and opinions are plenty. Let's choose a few angles to look at some of the debate surrounding emergent technology. Note that none of these are being prescribed as right or wrong, or even intelligent (in some cases), but these are a sampling of the many narratives surrounding emergent technology.
+What then are business leaders and managers to do? The perspectives and opinions are plenty. Let's choose a few angles to look at some of the debate surrounding emergent technology. Note that none of these are being prescribed as right or wrong, or even intelligent (in some cases), but these are a sampling of the many narratives surrounding emergent technology.
 
 [Workplace Culture](http://www.abc.net.au/religion/articles/2015/10/20/4335621.htm)
 
@@ -20,3 +20,4 @@ What then are business leaders and managers to do (besides make money)? The pers
 
 Read and compare the four articles, answer the [form questions](INPUT FORM), and be prepared to discuss in groups the implications and questions these perspectives raise.
 
+Additional reading: [Uber corporate culture case study](https://www.wired.com/story/uber-move-slow-test-things/) 
