@@ -20,6 +20,6 @@ What then are business leaders and managers to do? The perspectives and opinions
 
 [Ethics](https://www.scientificamerican.com/article/the-many-ethical-implications-of-emerging-technologies/)
 
-Read and compare the four articles, answer the [form questions](INPUT FORM), and be prepared to discuss in groups the implications and questions these perspectives raise.
+Read and compare the four articles, answer the [form questions](https://goo.gl/forms/15h1kKfsK4wjkHRA3), and be prepared to discuss in groups the implications and questions these perspectives raise.
 
 Additional reading: [Uber corporate culture case study](https://www.wired.com/story/uber-move-slow-test-things/) 
