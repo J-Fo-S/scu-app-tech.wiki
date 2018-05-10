@@ -40,6 +40,13 @@ And so the cloud is actually more of a farm, where massive computing clusters ar
 
 ### [In-Class Assignment](https://goo.gl/forms/6xX4sQMvysNrhkql1)
 
+### Simulation Exercise
+
+Simulation: You are CTO of a medium-sized international corporation (250 persons, $50 million USD Operating Budget). So far, the corporation has no significant IT/IS that take advantage of cloud computing. Intranet must still be accessed on site, data is stored locally but offsite, servers and maintenance are performed through a shared ownership and service contract, and sales are performed internally and are manually intensive.
+
+What services should the company move to the cloud? What might be too risky? What is an option “in the middle” that maximizes benefits of the cloud but safeguards risks?
+
+
 Further Reading
 
 ["Packet" Technical Description](https://en.wikipedia.org/wiki/Network_packet)
