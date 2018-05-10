@@ -40,7 +40,7 @@ And so the cloud is actually more of a farm, where massive computing clusters ar
 
 ### [In-Class Assignment](https://goo.gl/forms/6xX4sQMvysNrhkql1)
 
-### Simulation Exercise
+### [Simulation Exercise (Submit Answers Here Before End of Class)](https://goo.gl/forms/k7oZYTMVI50jpPTd2)
 
 Simulation: You are CTO of a medium-sized international corporation (250 persons, $50 million USD Operating Budget). So far, the corporation has no significant IT/IS that take advantage of cloud computing. Intranet must still be accessed on site, data is stored locally but offsite, servers and maintenance are performed through a shared ownership and service contract, and sales are performed internally and are manually intensive.
 
