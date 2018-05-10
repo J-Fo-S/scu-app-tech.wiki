@@ -38,8 +38,11 @@ So what, then, is the cloud? Simply, it is the technological extension of the af
 
 And so the cloud is actually more of a farm, where massive computing clusters are aggregated and linked into our WANs. The benefits are enormous, but should we be concerned with any risks? Read [here](http://knowledge.wharton.upenn.edu/article/up-in-the-cloud-hype-and-high-expectations-for-cloud-computing/), [here](http://labs.sogeti.com/6-benefits-9-risks-need-know-cloud-computing/), [here](https://www.lifewire.com/risks-involved-in-cloud-computing-2373215) and [here](https://www.forbes.com/sites/kpmg/2016/09/15/how-to-manage-5-key-risks-in-cloud-computing/#676ff0417542) 
 
+### [In-Class Assignment](https://goo.gl/forms/6xX4sQMvysNrhkql1)
 
 Further Reading
+
+["Packet" Technical Description](https://en.wikipedia.org/wiki/Network_packet)
 
 Saylor text p. 97: Client Side vs. Cloud Side
 p. 272 create Google site
