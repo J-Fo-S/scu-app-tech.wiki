@@ -1,4 +1,4 @@
-### Week 2 (Or, Week 1 2.0)
+### Week 02 (Or, Week 1 2.0)
 
 Last week we simulated a task: students were interns and I, your humble instructor, was some manager-type employee at some company. I asked you to assess our company's information systems. And as this is a new field for you, the first task was to understand some of the fundamental terminology of information system features and concepts. You were to review some literature, and organize the information you found in a spreadsheet as a team. Seems like a doable task, yet the results were very mixed, to put it nicely. Also, the results were highly inconsistent - each team chose and organized their information in drastically different ways. There was no standard. If we were actually a company, and I a manager of many teams, then it is unlikely we would be very successful. So what went wrong?
 
