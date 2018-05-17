@@ -14,6 +14,8 @@ Nanotechnology, on the other hand, is distinct that it works on a molecular or a
 
 For in-depth reference, see [1](http://www.iec.ch/whitepaper/pdf/iecWP-loT2020-LR.pdf) and [2](https://www.oecd.org/science/nanosafety/44108334.pdf)
 
+### [Answer the attendance question form](https://goo.gl/forms/XKvsTudD7jgMz72B3)
+
 ### Core Assignment 2: Top 3 Potential Benefits and Risks for Investing in IoT/Nanotechnology
 
 Scenario: A venture capitalist web publication has asked you - the young and promising business student - to write a 1-2 page article (7-8 paragraphs) that gives an overview of the top 3 potential benefits and risks of investing in IoT and/or nanotechnology. You are not expected to be an expert, but you are expected to have topical knowledge. Each potential benefit and risk must be specific and feature an example.
