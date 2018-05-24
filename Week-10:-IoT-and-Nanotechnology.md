@@ -18,10 +18,10 @@ For in-depth reference, see [1](http://www.iec.ch/whitepaper/pdf/iecWP-loT2020-L
 
 ### Core Assignment 2: Top 3 Potential Benefits and Risks for Investing in IoT/Nanotechnology
 
-### Scenario: A venture capitalist web publication has asked you - the young and promising business student - to write a 1-2 page article (7-8 paragraphs) that gives an overview of the top 3 potential benefits and risks of investing in IoT and/or nanotechnology. You are not expected to be an expert, but you are expected to have topical knowledge. Each potential benefit and risk must be specific and feature an example.
+**Scenario:** A venture capitalist web publication has asked you - the young and promising business student - to write a 1-2 page article (7-8 paragraphs) that gives an overview of the top 3 potential benefits and risks of investing in IoT and/or nanotechnology. You are not expected to be an expert, but you are expected to have topical knowledge. Each potential benefit and risk must be specific and feature an example.
 
-### Peer Review: Peer review 2 other students' articles and ask them each 2 questions for further explanation or clarification. They must do the same for your paper.
+**Peer Review:** Peer review 2 other students' articles and ask them each 2 questions for further explanation or clarification. They must do the same for your paper.
 
-### Revision: Choose the 2 questions from the peer reviews of your article you think are most important to improving your article. Revise your article to satisfy the questions.
+**Revision:** Choose the 2 questions from the peer reviews of your article you think are most important to improving your article. Revise your article to satisfy the questions.
 
-**Due Date: ~~May 30th, 11:59 P.M. (23:59)~~ June 14th, 11:59 P.M.**
+**Due Date: ~~May 30th, 11:59 P.M. (23:59)~~ June 14th, 11:59 P.M. (23:59)**
