@@ -22,7 +22,7 @@ Follow these links for a more substantial exploration of [AI](https://www.cnbc.c
 
 Your final project will be a group presentation. Grading, though, will be on an individual basis. Your group must be 4 persons, no more no less (unless there are no other students left). The presentations will be a short overview on the potential opportunities and risks of AI and blockchain for business information systems (IS). The total presentation time of the group should be between 8 and 10 minutes. This means individual speakers each should speak between 2 and 3 minutes. No more, no less. 
 
-####requirements: I do not expect you to be an expert at all. I do expect you to give me a general overview of the potential opportunities and risks of AI and blockchain as they relate to business information systems. I expect you to cite 3 (no more, no less) reputable sources in your speech. I expect you to speak efficiently - don't speak slowly to make a short presentation longer. 
+#### Requirements: I do not expect you to be an expert at all. I do expect you to give me a general overview of the potential opportunities and risks of AI and blockchain as they relate to business information systems. I expect you to cite 3 (no more, no less) reputable sources in your speech. I expect you to speak efficiently - don't speak slowly to make a short presentation longer. 
 
 Choose in your groups one person responsible for the following 4 required components:
 1. Potential opportunities of AI for IS
