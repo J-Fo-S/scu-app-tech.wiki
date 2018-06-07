@@ -16,5 +16,19 @@ How this works is likely not immediately clear despite the explanation, but one 
 
 This idea of blockchain - making transactions a verifiable and *immutable* (cannot be changed) data structure is currently being developed and applied to many other types of transactions and engagements beyond cryptocurrency. So-called smart contracts, property transactions, supply chains, healthcare and plenty more are examples. Again, supposedly, decentralization and autonomy from a central governing and/or dominant authority are the ideals. Also, it is claimed as being more secure and transparent. However, there is plenty of debate. Private blockchain networks are being developed and operated. Valuation of cryptocurrencies has been extraordinarily volatile. The ability to completely replace physical currencies is questionable. Egalitarian access is another issue - can this be truly globalized or is a technocratic development? Criminal use and exploitation of the technology is a real and evolving concern.
 
-Follow these links for a more substantial exploration of [AI](https://www.cnbc.com/2017/06/17/what-is-artificial-intelligence.html) and [blockchain](https://blockchain.berkeley.edu/workshops/) technologies.    
+Follow these links for a more substantial exploration of [AI](https://www.cnbc.com/2017/06/17/what-is-artificial-intelligence.html) and [blockchain](https://blockchain.berkeley.edu/workshops/) technologies.  
+
+### Final Project
+
+Your final project will be a group presentation. Grading, though, will be on an individual basis. Your group must be 4 persons, no more no less (unless there are no other students left). The presentations will be a short overview on the potential opportunities and risks of AI and blockchain for business information systems (IS). The total presentation time of the group should be between 8 and 10 minutes. This means individual speakers each should speak between 2 and 3 minutes. No more, no less. 
+
+####requirements: I do not expect you to be an expert at all. I do expect you to give me a general overview of the potential opportunities and risks of AI and blockchain as they relate to business information systems. I expect you to cite 3 (no more, no less) reputable sources in your speech. I expect you to speak efficiently - don't speak slowly to make a short presentation longer. 
+
+Choose in your groups one person responsible for the following 4 required components:
+1. Potential opportunities of AI for IS
+2. Potential risks of AI for IS
+3. Potential opportunities of blockchain for IS
+4. Potential risks of blockchain for IS
+
+Presentations begin immediately next class, Thursday, June 14th. Good luck. See the course assignment grading rubric for how you will be assessed.  
 
