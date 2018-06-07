@@ -22,6 +22,6 @@ For in-depth reference, see [1](http://www.iec.ch/whitepaper/pdf/iecWP-loT2020-L
 
 **Peer Review:** Peer review 2 other students' articles and ask them each 2 questions for further explanation or clarification. They must do the same for your paper.
 
-**Revision:** Choose the 2 questions from the peer reviews of your article you think are most important to improving your article. Revise your article to satisfy the questions.
+~~**Revision:** Choose the 2 questions from the peer reviews of your article you think are most important to improving your article. Revise your article to satisfy the questions.~~ EXTRA CREDIT IF DONE BUT NOT REQUIRED
 
 **Due Date: ~~May 30th, 11:59 P.M. (23:59)~~ June 14th, 11:59 P.M. (23:59)**
