@@ -32,3 +32,5 @@ Choose in your groups one person responsible for the following 4 required compon
 
 Presentations begin immediately next class, Thursday, June 14th. Good luck. See the course assignment grading rubric for how you will be assessed.  
 
+**Note:** If you did not attend class and do not have a group, you may choose just one of the four components above to speak on. All other requirements apply.
+
